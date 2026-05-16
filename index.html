@@ -17,5 +17,14 @@
 <body>
   <h1>Hallo Welt</h1>
   <p>Das ist die Ausgangslage für den Branch-Workflow-Test.</p>
+
+  <button style="background:red;color:#fff;padding:10px;border:0;font-size:20px;cursor:pointer" onclick="document.getElementById('msg').innerHTML='<b>JAAAAAA</b>'">klick mich!!!</button>
+  <div id="msg"></div>
+
+  <script>
+    var x = document.querySelector("button")
+    x.addEventListener("mouseover", function(){ x.style.background="green" })
+    x.addEventListener("mouseout", function(){ x.style.background="red" })
+  </script>
 </body>
 </html>
